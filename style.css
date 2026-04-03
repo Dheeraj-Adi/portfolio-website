@@ -50,3 +50,27 @@ ul {
 li {
   margin: 10px 0;
 }
+.project-card {
+  background: #1e293b;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+.project-card h3 {
+  margin: 0;
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.project-card a:hover {
+  color: white;
+}
+a {
+  transition: 0.3s;
+}
